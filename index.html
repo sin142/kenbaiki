@@ -1588,17 +1588,29 @@
             transform: scale(0.98);
         }
         .ticket-type-btn .name {
-            font-size: 20px;
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+            flex: 1;
+            min-width: 0;
+            margin-right: 16px;
+            font-size: 28px;
             font-weight: bold;
             line-height: 1.2;
         }
+        .ticket-type-btn .name .ja {
+            flex-shrink: 0;
+        }
         .ticket-type-btn .name .en {
-            font-size: 12px;
+            font-size: 15px;
             font-weight: normal;
+            color: var(--color-primary-subtext);
+            line-height: 1.25;
         }
         .ticket-type-btn .price {
-            font-size: 26px;
+            font-size: 28px;
             font-weight: bold;
+            flex-shrink: 0;
         }
         .ticket-modal-page {
             text-align: center;
@@ -2668,27 +2680,27 @@
                 <div class="ticket-modal-body">
                     <div class="ticket-modal-grid">
                         <button class="ticket-type-btn" onclick="selectTicketType('一般(18歳〜64歳)', 'Regular(ages 18-64)', 2200)">
-                            <div class="name">一般(18歳〜64歳)<br><span class="en">Regular(ages 18-64)</span></div>
+                            <div class="name"><span class="ja">一般(18歳〜64歳)</span><span class="en">Regular(ages 18-64)</span></div>
                             <div class="price">¥2200</div>
                         </button>
                         <button class="ticket-type-btn" onclick="selectTicketType('障がい者手帳割引※付き添い1名まで', 'Person with Disabilty Certificate', 1000)">
-                            <div class="name" style="font-size:16px;">障がい者手帳割引※付き添い1名まで<br><span class="en">Person with Disabilty<br>Certificate</span></div>
+                            <div class="name"><span class="ja">障がい者手帳割引※付き添い1名まで</span><span class="en">Person with Disabilty Certificate</span></div>
                             <div class="price">¥1000</div>
                         </button>
                         <button class="ticket-type-btn" onclick="selectTicketType('大学生・専門学校生', 'University Student/Professional Training Colleges', 1600)">
-                            <div class="name">大学生・専門学校生<br><span class="en">University Student/<br>Professional Training Colleges</span></div>
+                            <div class="name"><span class="ja">大学生・専門学校生</span><span class="en">University Student/Professional Training Colleges</span></div>
                             <div class="price">¥1600</div>
                         </button>
                         <button class="ticket-type-btn" onclick="selectTicketType('シニア(65歳以上)', 'Senior(ages Over 65)', 1300)">
-                            <div class="name">シニア(65歳以上)<br><span class="en">Senior(ages Over 65)</span></div>
+                            <div class="name"><span class="ja">シニア(65歳以上)</span><span class="en">Senior(ages Over 65)</span></div>
                             <div class="price">¥1300</div>
                         </button>
                         <button class="ticket-type-btn" onclick="selectTicketType('高校生', 'High School Student', 1100)">
-                            <div class="name">高校生<br><span class="en">High School Student</span></div>
+                            <div class="name"><span class="ja">高校生</span><span class="en">High School Student</span></div>
                             <div class="price">¥1100</div>
                         </button>
                         <button class="ticket-type-btn" onclick="selectTicketType('小人(3歳〜17歳)', 'Child(ages 3-17)', 1100)">
-                            <div class="name">小人(3歳〜17歳)<br><span class="en">Child(ages 3-17)</span></div>
+                            <div class="name"><span class="ja">小人(3歳〜17歳)</span><span class="en">Child(ages 3-17)</span></div>
                             <div class="price">¥1100</div>
                         </button>
                     </div>
