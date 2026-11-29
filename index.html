@@ -762,20 +762,22 @@
             box-sizing: border-box;
             display: grid;
             grid-template-columns: 1fr;
+            justify-items: center;
             gap: 10px;
         }
         .showtime-btn {
             background: linear-gradient(to bottom, var(--color-primary-light), var(--color-primary-dark));
             border: 2px solid var(--color-primary-border);
             border-radius: 6px;
-            padding: 8px 28px;
+            padding: 8px 36px;
             color: var(--color-primary-text);
             display: flex;
             justify-content: space-between;
             align-items: center;
             cursor: pointer;
             box-shadow: 0 4px 10px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.25);
-            width: 100%;
+            width: 680px;
+            max-width: 100%;
             height: 88px;
             box-sizing: border-box;
             transition: transform 0.1s;
@@ -820,7 +822,6 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-right: 10px;
             position: relative;
         }
         .showtime-status-chair {
