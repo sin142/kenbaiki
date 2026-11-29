@@ -769,11 +769,12 @@
             background: linear-gradient(to bottom, var(--color-primary-light), var(--color-primary-dark));
             border: 2px solid var(--color-primary-border);
             border-radius: 6px;
-            padding: 8px 36px;
+            padding: 8px 24px;
             color: var(--color-primary-text);
             display: flex;
-            justify-content: space-between;
+            justify-content: flex-start;
             align-items: center;
+            gap: 20px;
             cursor: pointer;
             box-shadow: 0 4px 10px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.25);
             width: 680px;
@@ -819,6 +820,7 @@
         .showtime-status-icon {
             width: 52px;
             height: 64px;
+            flex-shrink: 0;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -2242,13 +2244,6 @@
             <div class="showtime-list-area">
                 <!-- 09:50 (○相当: 未占有部分は中輝度の黄色、占有割合を下からグレーで塗りつぶし) -->
                 <div class="showtime-btn" onclick="selectShowtime('シアター7', '09:50', '11:15', 'circle')">
-                    <div class="showtime-info-left">
-                        <div class="showtime-theater-info">
-                            <span>シアター7</span>
-                            <span>座席数:101</span>
-                        </div>
-                        <div class="showtime-time-info">09:50 〜11:15</div>
-                    </div>
                     <div class="showtime-status-icon">
                         <svg class="showtime-status-chair" viewBox="0 0 56 70" xmlns="http://www.w3.org/2000/svg" aria-label="座席空き状況（やや混雑）">
                             <defs>
@@ -2263,17 +2258,17 @@
                             <path class="chair-outline" d="M 16 6 H 40 Q 46 6 46 12 V 28 H 49 Q 52 28 52 31 V 52 Q 52 55 49 55 H 45 V 63 Q 45 65 43 65 H 39 Q 37 65 37 63 V 55 H 19 V 63 Q 19 65 17 65 H 13 Q 11 65 11 63 V 55 H 7 Q 4 55 4 52 V 31 Q 4 28 7 28 H 10 V 12 Q 10 6 16 6 Z" fill="none" stroke="#181415" stroke-width="3" stroke-linejoin="round" />
                         </svg>
                     </div>
+                    <div class="showtime-info-left">
+                        <div class="showtime-theater-info">
+                            <span>シアター7</span>
+                            <span>座席数:101</span>
+                        </div>
+                        <div class="showtime-time-info">09:50 〜11:15</div>
+                    </div>
                 </div>
 
                 <!-- 13:10 (○相当: 未占有部分は中輝度の黄色、占有割合を下からグレーで塗りつぶし) -->
                 <div class="showtime-btn" onclick="selectShowtime('シアター9', '13:10', '14:35', 'circle')">
-                    <div class="showtime-info-left">
-                        <div class="showtime-theater-info">
-                            <span>シアター9</span>
-                            <span>座席数:101</span>
-                        </div>
-                        <div class="showtime-time-info">13:10 〜14:35</div>
-                    </div>
                     <div class="showtime-status-icon">
                         <svg class="showtime-status-chair" viewBox="0 0 56 70" xmlns="http://www.w3.org/2000/svg" aria-label="座席空き状況（やや混雑）">
                             <defs>
@@ -2288,17 +2283,17 @@
                             <path class="chair-outline" d="M 16 6 H 40 Q 46 6 46 12 V 28 H 49 Q 52 28 52 31 V 52 Q 52 55 49 55 H 45 V 63 Q 45 65 43 65 H 39 Q 37 65 37 63 V 55 H 19 V 63 Q 19 65 17 65 H 13 Q 11 65 11 63 V 55 H 7 Q 4 55 4 52 V 31 Q 4 28 7 28 H 10 V 12 Q 10 6 16 6 Z" fill="none" stroke="#181415" stroke-width="3" stroke-linejoin="round" />
                         </svg>
                     </div>
+                    <div class="showtime-info-left">
+                        <div class="showtime-theater-info">
+                            <span>シアター9</span>
+                            <span>座席数:101</span>
+                        </div>
+                        <div class="showtime-time-info">13:10 〜14:35</div>
+                    </div>
                 </div>
 
                 <!-- 16:30 (○相当: 未占有部分は中輝度の黄色、占有割合を下からグレーで塗りつぶし) -->
                 <div class="showtime-btn" onclick="selectShowtime('シアター11', '16:30', '17:55', 'circle')">
-                    <div class="showtime-info-left">
-                        <div class="showtime-theater-info">
-                            <span>シアター11</span>
-                            <span>座席数:101</span>
-                        </div>
-                        <div class="showtime-time-info">16:30 〜17:55</div>
-                    </div>
                     <div class="showtime-status-icon">
                         <svg class="showtime-status-chair" viewBox="0 0 56 70" xmlns="http://www.w3.org/2000/svg" aria-label="座席空き状況（やや混雑）">
                             <defs>
@@ -2313,17 +2308,17 @@
                             <path class="chair-outline" d="M 16 6 H 40 Q 46 6 46 12 V 28 H 49 Q 52 28 52 31 V 52 Q 52 55 49 55 H 45 V 63 Q 45 65 43 65 H 39 Q 37 65 37 63 V 55 H 19 V 63 Q 19 65 17 65 H 13 Q 11 65 11 63 V 55 H 7 Q 4 55 4 52 V 31 Q 4 28 7 28 H 10 V 12 Q 10 6 16 6 Z" fill="none" stroke="#181415" stroke-width="3" stroke-linejoin="round" />
                         </svg>
                     </div>
+                    <div class="showtime-info-left">
+                        <div class="showtime-theater-info">
+                            <span>シアター11</span>
+                            <span>座席数:101</span>
+                        </div>
+                        <div class="showtime-time-info">16:30 〜17:55</div>
+                    </div>
                 </div>
 
                 <!-- 18:45 (○相当: 未占有部分は中輝度の黄色、占有割合を下からグレーで塗りつぶし) -->
                 <div class="showtime-btn" onclick="selectShowtime('シアター8', '18:45', '20:10', 'circle')">
-                    <div class="showtime-info-left">
-                        <div class="showtime-theater-info">
-                            <span>シアター8</span>
-                            <span>座席数:101</span>
-                        </div>
-                        <div class="showtime-time-info">18:45 〜20:10</div>
-                    </div>
                     <div class="showtime-status-icon">
                         <svg class="showtime-status-chair" viewBox="0 0 56 70" xmlns="http://www.w3.org/2000/svg" aria-label="座席空き状況（やや混雑）">
                             <defs>
@@ -2338,17 +2333,17 @@
                             <path class="chair-outline" d="M 16 6 H 40 Q 46 6 46 12 V 28 H 49 Q 52 28 52 31 V 52 Q 52 55 49 55 H 45 V 63 Q 45 65 43 65 H 39 Q 37 65 37 63 V 55 H 19 V 63 Q 19 65 17 65 H 13 Q 11 65 11 63 V 55 H 7 Q 4 55 4 52 V 31 Q 4 28 7 28 H 10 V 12 Q 10 6 16 6 Z" fill="none" stroke="#181415" stroke-width="3" stroke-linejoin="round" />
                         </svg>
                     </div>
+                    <div class="showtime-info-left">
+                        <div class="showtime-theater-info">
+                            <span>シアター8</span>
+                            <span>座席数:101</span>
+                        </div>
+                        <div class="showtime-time-info">18:45 〜20:10</div>
+                    </div>
                 </div>
 
                 <!-- 21:40 (◎相当: 未占有部分は高輝度の明るい緑色、占有割合を下からグレーで塗りつぶし) -->
                 <div class="showtime-btn" onclick="selectShowtime('シアター11', '21:40', '23:05', 'double_circle')">
-                    <div class="showtime-info-left">
-                        <div class="showtime-theater-info">
-                            <span>シアター11</span>
-                            <span>座席数:101</span>
-                        </div>
-                        <div class="showtime-time-info">21:40 〜23:05</div>
-                    </div>
                     <div class="showtime-status-icon">
                         <svg class="showtime-status-chair" viewBox="0 0 56 70" xmlns="http://www.w3.org/2000/svg" aria-label="座席空き状況（空席あり）">
                             <defs>
@@ -2362,6 +2357,13 @@
                             </g>
                             <path class="chair-outline" d="M 16 6 H 40 Q 46 6 46 12 V 28 H 49 Q 52 28 52 31 V 52 Q 52 55 49 55 H 45 V 63 Q 45 65 43 65 H 39 Q 37 65 37 63 V 55 H 19 V 63 Q 19 65 17 65 H 13 Q 11 65 11 63 V 55 H 7 Q 4 55 4 52 V 31 Q 4 28 7 28 H 10 V 12 Q 10 6 16 6 Z" fill="none" stroke="#181415" stroke-width="3" stroke-linejoin="round" />
                         </svg>
+                    </div>
+                    <div class="showtime-info-left">
+                        <div class="showtime-theater-info">
+                            <span>シアター11</span>
+                            <span>座席数:101</span>
+                        </div>
+                        <div class="showtime-time-info">21:40 〜23:05</div>
                     </div>
                 </div>
             </div>
