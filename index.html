@@ -255,9 +255,11 @@
             padding-top: 15px; /* 上部に余白を追加して、中の要素が背景内にあるように見せる */
         }
 
-        /* 作品選択画面専用のラッパー（高さを広げる） */
+        /* 作品選択画面専用のラッパー（高さを最大限に広げる） */
         #screen-movie .content-wrapper-bg {
-            height: 880px;
+            height: 900px;
+            padding-top: 14px;
+            margin-bottom: 0;
         }
 
 
@@ -485,58 +487,71 @@
 
         /* --- 作品選択画面専用スタイル --- */
         .movie-header-area {
-            margin-top: 60px;
+            margin-top: 50px;
             margin-left: 170px;
-            margin-bottom: 15px;
+            width: calc(100% - 220px);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-sizing: border-box;
+        }
+        .movie-header-left {
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+        }
+        .movie-header-right {
+            display: flex;
+            align-items: baseline;
+            gap: 20px;
+            background-color: var(--color-surface-card);
+            border: 1px solid var(--color-chrome-mid);
+            border-radius: 6px;
+            padding: 4px 18px;
+        }
+        .movie-date-badge {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--color-text-main);
         }
         .movie-title-main {
-            font-size: 38px;
+            font-size: 26px;
             font-weight: normal;
             color: var(--color-text-main);
-            margin-bottom: 5px;
+            margin-bottom: 0;
         }
         .movie-title-sub {
-            font-size: 24px;
+            font-size: 16px;
             color: var(--color-text-muted);
-        }
-        .movie-date-box {
-            width: calc(100% - 30px); /* 左右の余白を考慮 */
-            margin: 0 auto; /* 中央揃え */
-            background-color: var(--color-surface-card);
-            border-bottom: 1px solid var(--color-chrome-mid);
-            padding: 10px 20px;
-            font-size: 30px;
-            color: var(--color-text-main);
-            box-sizing: border-box;
         }
         .movie-count-area {
             text-align: right;
-            margin-top: 8px;
-            margin-right: 50px;
-            font-size: 22px;
+            margin: 0;
+            font-size: 16px;
             color: var(--color-text-muted);
         }
         .movie-count-num {
             color: var(--color-text-main);
-            font-size: 32px;
+            font-size: 22px;
             font-weight: bold;
-            margin: 0 5px;
+            margin: 0 4px;
         }
         .movie-grid {
             width: 100%;
             padding: 0 30px;
             display: grid;
             grid-template-columns: 1fr;
-            gap: 7px;
-            margin-top: 8px;
-            margin-bottom: 100px; /* ページネーションと重ならないよう余白を設ける */
+            gap: 10px;
+            margin-top: 0;
+            margin-bottom: 80px; /* ページネーションとの間に十分な余白を設ける */
             box-sizing: border-box;
         }
         .movie-btn {
             background: linear-gradient(to bottom, var(--color-primary-light), var(--color-primary-dark));
             border: 1px solid var(--color-primary-border);
-            border-radius: 4px;
-            padding: 0 24px;
+            border-radius: 5px;
+            padding: 0 28px 0 20px;
             color: var(--color-primary-text);
             text-align: left;
             cursor: pointer;
@@ -544,40 +559,79 @@
             display: flex;
             flex-direction: row;
             align-items: center;
-            justify-content: space-between;
-            gap: 20px;
+            justify-content: flex-start;
+            gap: 18px;
             transition: transform 0.1s;
-            height: 54px;
+            height: 70px;
             box-sizing: border-box;
         }
         .movie-btn:active {
             transform: scale(0.99);
         }
-        .movie-btn-title {
-            font-size: 22px;
-            font-weight: bold;
-            line-height: 1.2;
-            margin-bottom: 0;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+        .movie-badge-slot {
+            width: 84px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .movie-btn-en {
-            font-size: 16px;
-            color: var(--color-primary-subtext);
+        .movie-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 76px;
+            height: 36px;
+            border-radius: 4px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-sizing: border-box;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+        }
+        .movie-badge.badge-sub {
+            background-color: #3D0606;
+            color: #FCEAEA;
+            border: none;
+        }
+        .movie-badge.badge-dub {
+            background-color: #FCEAEA;
+            color: #4A0808;
+            border: none;
+        }
+        .movie-btn-texts {
+            display: flex;
+            flex-direction: row;
+            align-items: baseline;
+            gap: 20px;
+            min-width: 0;
+            flex: 1;
+        }
+        .movie-btn-title {
+            font-size: 32px;
+            font-weight: bold;
+            line-height: 1.15;
+            margin-bottom: 0;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
             flex-shrink: 0;
         }
+        .movie-btn-en {
+            font-size: 20px;
+            color: var(--color-primary-subtext);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-width: 0;
+        }
         
         .movie-pagination-area {
             position: absolute;
-            bottom: 20px; /* 位置をさらに下に調整 */
-            right: 40px;
+            bottom: 16px; /* 作品ボタンとの間隔を確保しつつ下部に配置 */
+            right: 30px;
             display: flex;
             align-items: center;
-            gap: 25px;
+            gap: 18px;
             width: auto;
             justify-content: flex-end;
         }
@@ -593,16 +647,16 @@
             align-items: baseline;
         }
         .movie-page-current {
-            font-size: 36px;
+            font-size: 26px;
             font-weight: bold;
             color: var(--color-text-main);
         }
         .movie-page-total {
-            font-size: 24px;
+            font-size: 18px;
         }
         .movie-page-label {
-            font-size: 16px;
-            margin-top: 5px;
+            font-size: 12px;
+            margin-top: 2px;
         }
 
         /* ページネーション用ボタン共通スタイル */
@@ -610,24 +664,24 @@
             border: none;
             border-radius: 6px;
             color: var(--color-blue-btn-text);
-            padding: 8px 30px; /* サイズ調整 */
-            font-size: 22px; /* サイズ調整 */
+            padding: 5px 20px; /* コンパクト化 */
+            font-size: 17px; /* コンパクト化 */
             font-weight: bold;
             cursor: pointer;
             box-shadow: 0 4px 10px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.18);
             display: flex;
             flex-direction: column;
             align-items: center;
-            width: 180px; /* サイズ調整 */
+            width: 150px; /* コンパクト化 */
             transition: transform 0.1s;
         }
         .movie-nav-btn:active {
             transform: scale(0.98);
         }
         .movie-nav-btn .en {
-            font-size: 12px; /* サイズ調整 */
+            font-size: 10px; /* コンパクト化 */
             font-weight: normal;
-            margin-top: 3px; /* マージン調整 */
+            margin-top: 1px; /* マージン調整 */
         }
         .movie-next-btn,
         .movie-prev-btn {
@@ -2036,20 +2090,20 @@
 
         <!-- メインコンテンツ -->
         <div class="movie-header-area">
-            <div class="movie-title-main">ご覧になる作品をお選びください。</div>
-            <div class="movie-title-sub">Please select a movie.</div>
+            <div class="movie-header-left">
+                <div class="movie-title-main">ご覧になる作品をお選びください。</div>
+                <div class="movie-title-sub">Please select a movie.</div>
+            </div>
+            <div class="movie-header-right">
+                <span class="movie-date-badge">本日の上映</span>
+                <div class="movie-count-area">
+                    上映作品数： <span id="movie-total-count" class="movie-count-num">0</span> 作品
+                </div>
+            </div>
         </div>
 
         <!-- コンテンツ領域 -->
         <div class="content-wrapper-bg">
-            <div class="movie-date-box">
-                本日の上映
-            </div>
-
-            <div class="movie-count-area">
-                上映作品数： <span id="movie-total-count" class="movie-count-num">0</span> 作品
-            </div>
-
             <!-- JavaScriptで動的に要素が追加されるコンテナ -->
             <div id="movie-grid-container" class="movie-grid">
                 <!-- ムービーボタンがここに挿入されます -->
@@ -3287,8 +3341,8 @@
         { title: "【吹替】ブリパニック", en: "Buripanic" },
         { title: "【字幕】ブリパニック", en: "Buripanic" },
         { title: "【吹替】グレートマザー", en: "The Great Mother" },
-        { title: "【吹替】パリの週末", en: "A Weekend in Paris" },
         { title: "【吹替】ホワイトポーン", en: "The White Pawn" },
+        { title: "【字幕】ホワイトポーン", en: "The White Pawn" },
         { title: "【字幕】リチャード・スミス / 七転八起", en: "Richard Smith: Seven Falls, Eight Rises" },
         { title: "【字幕】ジャン", en: "Jan" },
         { title: "【吹替】メアリー・スミスと魔女の杖", en: "Mary Smith and the Witch's Wand" },
@@ -3320,11 +3374,24 @@
             btn.className = 'movie-btn';
             
             btn.onclick = () => selectMovie(movie.title, movie.en);
-            
-            let htmlContent = `<div class="movie-btn-title">${movie.title}</div>`;
+
+            let badgeHtml = '';
+            let displayTitle = movie.title;
+            const match = movie.title.match(/^【(字幕|吹替)】(.*)$/);
+            if (match) {
+                const badgeType = match[1];
+                displayTitle = match[2];
+                const badgeClass = (badgeType === '字幕') ? 'badge-sub' : 'badge-dub';
+                badgeHtml = `<span class="movie-badge ${badgeClass}">${badgeType}</span>`;
+            }
+
+            let htmlContent = `<div class="movie-badge-slot">${badgeHtml}</div>`;
+            htmlContent += `<div class="movie-btn-texts">`;
+            htmlContent += `<div class="movie-btn-title">${displayTitle}</div>`;
             if (movie.en) {
                 htmlContent += `<div class="movie-btn-en">${movie.en}</div>`;
             }
+            htmlContent += `</div>`;
             btn.innerHTML = htmlContent;
             
             container.appendChild(btn);
