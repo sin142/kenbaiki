@@ -3857,9 +3857,11 @@
                         if (row === 'F' && (col === 9 || col === 10)) status = 'reserved';
                         if (row === 'H' && col === 10) status = 'reserved';
                         if (row === 'G' && col === 8) status = 'reserved';
+                        if (row === 'B' && col === 11) status = 'reserved';
+                        if (row === 'A' && col === 9) status = 'reserved';
 
                         // ○（circle）の上映時間の場合は、G列とH列をすべて予約済み（埋まっている）にする
-                        if (statusType === 'circle' && (row === 'G' || row === 'H')) {
+                        if (statusType === 'circle' && (row === 'G' || row === 'H' || row === 'A' || row === 'B')) {
                             status = 'reserved';
                         }
 
